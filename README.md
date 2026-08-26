@@ -19,11 +19,9 @@ I am a student of BE AI/ML in Bangalore.
 
 ## 📊 GitHub Stats:
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ayush4363&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=ayush4363&theme=dark&hide_border=false&show_icons=true)
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=ayush4363&theme=dark&hide_border=false)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ayush4363&theme=dark&hide_border=false&layout=compact)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ayush4363&theme=dark&hide_border=false&layout=compact)
 
 ## 🧩 LeetCode:
 
